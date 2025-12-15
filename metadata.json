@@ -1,0 +1,5 @@
+{
+  "name": "DevFolio - Interactive 3D Portfolio",
+  "description": "A high-performance frontend developer portfolio featuring 3D visuals with Three.js, smooth animations with GSAP, and a modern dark UI.",
+  "requestFramePermissions": []
+}
